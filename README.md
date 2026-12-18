@@ -133,21 +133,21 @@ After each guess, the solver collects the feedback returned by the puzzle, then 
 
 At each step of the Wordle solver, the algorithm maintains a set $S$ of possible secret words consistent with all feedback observed so far (which is `self.words_next_guess_scores`). For a possible guess $g$, the solver simulates its feedback pattern against every possible secret $w \in S$. Each feedback pattern corresponds to a bucket
 
-$$
+```math
 S_p(g) = \left\{ w \in S : \text{pattern}(g,w) = p \right\},
-$$
+```
 
 so the guess $g$ partitions the candidate set $S$ into disjoint subsets ${S_p(g)}$.
 
-Let $N = |S|$, $s_p(g) = |S_p(g)|$.
+Let $N = \left|S\right|$, $s_p(g) = \left|S_p(g)\right|$.
 
 #### Entropy (Information Gain)
 
 The information gained from guess $g$ is measured by the entropy of the induced partition:
 
-$$
+```math
 H(g) = -\sum_{p} \frac{s_p(g)}{N} \log_2\left(\frac{s_p(g)}{N}\right).
-$$
+```
 
 A higher entropy indicates that the guess is expected to provide more information on average.
 
@@ -155,11 +155,11 @@ A higher entropy indicates that the guess is expected to provide more informatio
 
 To better align the objective with minimizing total guesses, the solver also computes the expected number of remaining candidates after playing $g$:
 
-$$
+```math
 E_{\text{size}}(g)
 = \sum_p \frac{s_p(g)}{N} \cdot s_p(g)
 = \frac{1}{N} \sum_p (s_p(g))^2 .
-$$
+```
 
 This penalizes guesses that leave large surviving buckets.
 
@@ -167,9 +167,9 @@ This penalizes guesses that leave large surviving buckets.
 
 Since Wordle enforces a strict six-guess limit, worst-case behavior matters. The solver therefore computes:
 
-$$
+```math
 \text{max\_bucket}(g) = \max_p s_p(g),
-$$
+```
 
 which represents the largest possible candidate set remaining after the guess.
 
@@ -177,9 +177,9 @@ which represents the largest possible candidate set remaining after the guess.
 
 The final score used to rank guesses combines these criteria:
 
-$$
+```math
 \text{Score}(g) = H(g)-\alpha \frac{\text{max\_bucket}(g)}{N}-\beta \frac{E_{\text{size}}(g)}{N}+\gamma \frac{\mathbf{1}{\{g \in S\}}}{N},
-$$
+```
 
 where:
 
