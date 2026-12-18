@@ -6,7 +6,7 @@ Developed by [Steven Chen](https://www.sttlchen.com/) and Yijie Huang, based on 
 
 Wordle is a word puzzle where you get six tries to guess a five-letter word. Try the official game on [The New York Times Wordle website](https://www.nytimes.com/games/wordle/index.html).
 
-<img src="intro.png" width="256" alt="Image description">
+<img src="intro.png" width="350" alt="Image description">
 
 ## How to play Wordle in Python
 
