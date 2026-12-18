@@ -60,7 +60,7 @@ p.guess("basij")
 
     - Yellow: The letter appears in the target word but is in the wrong position.
 
-    - White: The letter does not appear in the target word, or all occurrences of that letter have already been accounted for.
+    - Gray: The letter does not appear in the target word, or all occurrences of that letter have already been accounted for.
 
 7. Inspect the puzzle and its status. To display the complete guessing history, evaluate the puzzle object:
 
