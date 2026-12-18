@@ -1,12 +1,12 @@
 # Entropy-based Wordle Solver
 
-Developed by Steven Chen and Yijie Huang, based on skeleton code for a Python implementation of Wordle provided by Professor Colin Rundel at Duke University.
+Developed by [Steven Chen](https://www.sttlchen.com/) and Yijie Huang, based on skeleton code for a Python implementation of Wordle provided by Professor Colin Rundel at Duke University.
 
 ## What is Wordle?
 
 Wordle is a word puzzle where you get six tries to guess a five-letter word. Try the official game on [The New York Times Wordle website](https://www.nytimes.com/games/wordle/index.html).
 
-![intro.png](intro.png)
+<img src="intro.png" width="256" alt="Image description">
 
 ## How to play Wordle in Python
 
