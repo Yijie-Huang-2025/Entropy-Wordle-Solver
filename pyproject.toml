@@ -1,7 +1,9 @@
 [project]
-name = "hw1"
+name = "entropy-wordle-solver"
 version = "0.1.0"
+description = "An entropy-based Wordle solver"
 requires-python = ">=3.14"
-dependencies = [
-    "jupyter>=1.1.1",
-]
+dependencies = []
+
+[tool.uv]
+package = false
