@@ -134,7 +134,7 @@ After each guess, the solver collects the feedback returned by the puzzle, then 
 At each step of the Wordle solver, the algorithm maintains a set $S$ of possible secret words consistent with all feedback observed so far (which is `self.words_next_guess_scores`). For a possible guess $g$, the solver simulates its feedback pattern against every possible secret $w \in S$. Each feedback pattern corresponds to a bucket
 
 $$
-S_p(g) = \{ w \in S : \text{pattern}(g,w) = p \},
+S_p(g) = \left\{ w \in S : \text{pattern}(g,w) = p \right\},
 $$
 
 so the guess $g$ partitions the candidate set $S$ into disjoint subsets ${S_p(g)}$.
