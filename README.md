@@ -30,7 +30,7 @@ import wordle
 ```python
 p = wordle.puzzle(seed=123)
 ```
-6. Play the game by submitting five-letter guesses using the guess() method. Each guess returns feedback indicating which letters are correct.
+6. Play the game by submitting five-letter guesses using the `guess()` method. Each guess returns feedback indicating which letters are correct.
 ``` python
 p.guess("acute")
 ```
