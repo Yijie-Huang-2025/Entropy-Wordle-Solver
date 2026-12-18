@@ -21,6 +21,7 @@ uv sync
 ```bash
 uv run python
 ```
+- Alternatively, you can run the scripts using your locally installed Python interpreter. Python 3.10 or later is required, although we recommend Python 3.11 or newer. Please note that the scripts have only been tested with Python 3.14.
 4. Import the Wordle module in the Python session:
 ```python
 import wordle
