@@ -226,8 +226,8 @@ import solver
 import random
 
 
-random.seed(123)
-n = 500            # Adjust the number of puzzles here. Note that solving a large number of puzzles may take considerable time.
+random.seed(123)    # Pick a random seed here
+n = 500             # Adjust the number of puzzles here. Note that solving a large number of puzzles may take considerable time.
 
 puzzles  = [wordle.puzzle() for i in range(n)]
 attempts = [solver.puzzle_solver(p) for p in puzzles]
